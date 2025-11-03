@@ -1,0 +1,4 @@
+{
+    "android-emulator-launcher.emulatorPath": "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\emulator\\emulator.exe",
+    "android-emulator-launcher.adbPath": "C:\\Users\\hp\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe"
+}
